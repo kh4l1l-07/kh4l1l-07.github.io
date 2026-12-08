@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Al Khalil Al-Quseimi | Cybersecurity &amp; Software Development</title>
+  <meta name="description" content="Portfolio of Al Khalil Al-Quseimi: cybersecurity undergraduate at GUtech with CTF experience, Kali Linux and network-analysis tooling, plus C++ and Godot game development.">
+  <meta name="author" content="Al Khalil Al-Quseimi">
+  <meta property="og:title" content="Al Khalil Al-Quseimi | Cybersecurity & Software Development">
+  <meta property="og:description" content="Cybersecurity undergraduate at GUtech. CTF competitor, C++ and Godot developer.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0a0c0b">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="top">
+    <div class="nav__inner">
+      <a class="brand" href="#top" aria-label="Back to top">
+        <span class="brand__mark" aria-hidden="true">AK</span>
+        <span class="brand__name">Al Khalil Al-Quseimi</span>
+      </a>
+      <button class="nav__toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="nav-links" class="nav__links" aria-label="Primary">
+        <a href="#security">Security</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a class="nav__gh" href="https://github.com/kh4l1l-07" target="_blank" rel="noopener">GitHub ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Oman · BSc Cybersecurity, GUtech</p>
+          <h1 id="hero-title">Al Khalil<br>Al-Quseimi</h1>
+          <p class="hero__role"><b>Cybersecurity Undergraduate</b> <span class="sep" aria-hidden="true">|</span> <b>Software &amp; Game Developer</b></p>
+          <p class="hero__intro">
+            I'm a cybersecurity student who likes to understand how systems work and how they break.
+            I compete in Capture the Flag events and work in Kali Linux with tools like Nmap, Metasploit,
+            Wireshark and tcpdump. I also write software: C++ gameplay code for a team-built game and my own Godot project,
+            <strong>ARDENOVA</strong>.
+          </p>
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#projects">View projects</a>
+            <a class="btn" href="https://github.com/kh4l1l-07" target="_blank" rel="noopener">GitHub ↗</a>
+            <a class="btn btn--ghost" href="#contact">Contact</a>
+          </div>
+        </div>
+
+        <figure class="code-panel term" aria-label="Profile summary styled as a terminal">
+          <div class="code-panel__bar">
+            <span class="code-panel__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="code-panel__file">al-khalil@kali: ~</span>
+          </div>
+<pre class="code"><code><span class="p">┌──(al-khalil㉿kali)-[~]</span>
+<span class="p">└─$</span> whoami
+cybersecurity undergraduate @ GUtech (2029)
+
+<span class="p">└─$</span> cat toolkit.txt
+<span class="k">recon</span>      nmap
+<span class="k">exploit</span>    metasploit
+<span class="k">traffic</span>    wireshark, tcpdump
+<span class="k">platform</span>   kali linux, bash
+<span class="k">code</span>       c++, python, java
+
+<span class="p">└─$</span> cat achievements.txt
+GUtech CTF x2 · <span class="n">team top 5</span>
+<span class="p">└─$</span> <span class="cursor" aria-hidden="true">▋</span></code></pre>
+        </figure>
+      </div>
+
+      <div class="wrap">
+        <ul class="hero__facts" aria-label="Highlights">
+          <li><span class="num">Top 5</span><span>Team placement, GUtech Capture the Flag</span></li>
+          <li><span class="num">Kali</span><span>Nmap, Metasploit, Wireshark, tcpdump</span></li>
+          <li><span class="num">C++</span><span>Gameplay systems in a 5-person Raylib project</span></li>
+          <li><span class="num">Godot 4</span><span>ARDENOVA, my own game in development</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ SECURITY ============ -->
+    <section class="section" id="security" aria-labelledby="security-title">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="label">01 / Security</p>
+          <h2 id="security-title">Cybersecurity</h2>
+          <p class="section__lede">My main field. I'm studying it at GUtech, competing in CTFs and practising offensive and defensive tooling.</p>
+        </header>
+
+        <article class="card card--wide" id="ctf">
+          <div class="ctf">
+            <div class="ctf__intro">
+              <div class="card__meta">
+                <span class="tag tag--status tag--done">Team top 5</span>
+                <span class="tag">Capture the Flag</span>
+              </div>
+              <h3>GUtech Capture the Flag</h3>
+              <p class="card__sub">Two university CTF competitions</p>
+              <p>
+                I competed in two Capture the Flag competitions at GUtech, and in one of them
+                <strong>my team placed in the top five</strong>. CTFs mean working through security challenges
+                against the clock: enumerating targets, analysing what you find, splitting the work across the team
+                and figuring out unfamiliar systems quickly.
+              </p>
+            </div>
+            <ol class="timeline" aria-label="CTF and training record">
+              <li><span class="timeline__k">CTF #1</span><span>GUtech Capture the Flag: competed as part of a team</span></li>
+              <li><span class="timeline__k">CTF #2</span><span>GUtech Capture the Flag: <strong>team top-5 placement</strong></span></li>
+              <li><span class="timeline__k">Training</span><span>TryHackMe: Linux Fundamentals (completed)</span></li>
+              <li><span class="timeline__k">Training</span><span>TryHackMe: Networking Fundamentals (completed)</span></li>
+            </ol>
+          </div>
+        </article>
+
+        <div class="tools" aria-label="Security tools I use">
+          <article class="tool">
+            <span class="tool__k">Platform</span>
+            <h3>Kali Linux</h3>
+            <p>My main environment for security work: the command line, Bash and the standard Kali toolset.</p>
+          </article>
+          <article class="tool">
+            <span class="tool__k">Reconnaissance</span>
+            <h3>Nmap</h3>
+            <p>Host discovery, port and service scanning, and version detection to map a target's attack surface.</p>
+          </article>
+          <article class="tool">
+            <span class="tool__k">Exploitation</span>
+            <h3>Metasploit</h3>
+            <p>Finding and running exploit modules and payloads against vulnerable services in lab and CTF targets.</p>
+          </article>
+          <article class="tool">
+            <span class="tool__k">Traffic analysis</span>
+            <h3>Wireshark</h3>
+            <p>Capturing and inspecting packets, following streams and filtering protocols to see what's on the wire.</p>
+          </article>
+          <article class="tool">
+            <span class="tool__k">Packet capture</span>
+            <h3>tcpdump</h3>
+            <p>Command-line packet capture and filtering, useful on remote or headless systems.</p>
+          </article>
+          <article class="tool">
+            <span class="tool__k">Foundations</span>
+            <h3>Linux &amp; Networking</h3>
+            <p>File systems, permissions and processes; the OSI model, IP addressing and core protocols.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section section--alt" id="projects" aria-labelledby="projects-title">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="label">02 / Software</p>
+          <h2 id="projects-title">Projects</h2>
+          <p class="section__lede">The software I've built, from team coursework to my own game.</p>
+        </header>
+
+        <!-- OOP GAME -->
+        <article class="card card--feature" id="oop-game">
+          <div class="card__media">
+            <button class="shot" data-full="assets/img/oop-overview.jpg" data-caption="OOP Zombie Survival Game: tutorial, wave combat and game-over screens (from our final presentation).">
+              <img src="assets/img/oop-overview.jpg" width="1600" height="900" loading="lazy"
+                   alt="Presentation slide showing the tutorial level, movement training, combat practice, wave combat and game-over screens">
+            </button>
+            <div class="shot-row">
+              <button class="shot shot--small" data-full="assets/img/oop-class-design.jpg" data-caption="Class design: Entity base class with Player and Enemy, plus bullet, Loot and Guide classes.">
+                <img src="assets/img/oop-class-design.jpg" width="1600" height="900" loading="lazy" alt="UML-style class diagram of the game">
+              </button>
+              <button class="shot shot--small" data-full="assets/img/oop-tutorial-states.jpg" data-caption="Tutorial state machine: INTRO, MOVEMENT_CHECK, COMBAT_PRACTICE, FINISHED, then the real game.">
+                <img src="assets/img/oop-tutorial-states.jpg" width="1600" height="900" loading="lazy" alt="Diagram of the tutorial state machine with screenshots of each state">
+              </button>
+            </div>
+            <p class="media-note">Slides from our final course presentation. Click to enlarge.</p>
+          </div>
+
+          <div class="card__body">
+            <div class="card__meta">
+              <span class="tag tag--status tag--done">Completed</span>
+              <span class="tag">Team of 5</span>
+              <span class="tag">University course · 2026</span>
+            </div>
+            <h3>OOP Zombie Survival Game</h3>
+            <p class="card__sub">C++17 / Raylib 5.5: object-oriented top-down shooter</p>
+            <p>
+              A top-down survival shooter for our Object-Oriented Programming course. You move with WASD, aim
+              and shoot with the mouse, and fight waves of zombies that chase you and get stronger each wave.
+              Some zombies drop loot that lets you pick an upgrade. A guided tutorial runs before the first wave.
+            </p>
+
+            <h4 class="mini">What I built <span class="muted">(visible in the commit history)</span></h4>
+            <ul class="checks">
+              <li><strong>Mouse-directed shooting:</strong> normalised aim vector, fire-rate cooldown, ammo limit</li>
+              <li><strong>Entity hierarchy:</strong> <code>Entity</code> base class with virtual <code>Draw()</code> / <code>Getrect()</code>; <code>Player</code> and <code>Enemy</code> inherit from it</li>
+              <li><strong>Collision and damage:</strong> bullet/enemy and enemy/player checks with <code>CheckCollisionRecs</code>, reverse-iteration bullet removal, invincibility frames after a hit</li>
+              <li><strong>Enemy spawning and pursuit:</strong> initial spawning, chase movement and a per-enemy damage value</li>
+              <li><strong>Loot and upgrades:</strong> 50% drop chance, pause-and-choose upgrade screen (heal / ammo / damage), balance tuning</li>
+            </ul>
+            <p class="team-note">
+              Teammates built the wave counter, HUD and health bar, the tutorial guide NPC and its state machine,
+              and refactored the classes for encapsulation and pointers.
+            </p>
+
+            <div class="chips" aria-label="Concepts">
+              <span>C++17</span><span>Raylib</span><span>CMake</span><span>Inheritance</span><span>Polymorphism</span><span>Composition</span><span>AABB collision</span><span>State machine</span>
+            </div>
+            <p class="card__links">
+              <a class="link" href="https://github.com/kh4l1l-07/oop-project" target="_blank" rel="noopener">Source code on GitHub ↗</a>
+            </p>
+          </div>
+        </article>
+
+        <!-- ARDENOVA -->
+        <article class="card card--feature card--flip" id="ardenova">
+          <div class="card__media">
+            <button class="shot" data-full="assets/img/ardenova-character-select.jpg" data-caption="ARDENOVA: two-player character select with independent P1 / P2 cursors (in-engine capture, Godot 4). Character art is placeholder.">
+              <img src="assets/img/ardenova-character-select.jpg" width="1280" height="720" loading="lazy"
+                   alt="ARDENOVA VS Battle character select screen with a 15-character grid and player 1 and player 2 panels">
+            </button>
+            <div class="shot-row">
+              <button class="shot shot--small" data-full="assets/img/ardenova-main-menu.jpg" data-caption="ARDENOVA: main menu (in-engine capture). Character art is placeholder.">
+                <img src="assets/img/ardenova-main-menu.jpg" width="1280" height="720" loading="lazy"
+                     alt="ARDENOVA main menu with Story, VS Battle, Practice, Settings and Quit options">
+              </button>
+              <button class="shot shot--small" data-full="assets/img/ardenova-settings.jpg" data-caption="ARDENOVA: settings menu with Display / Audio / Controls tabs.">
+                <img src="assets/img/ardenova-settings.jpg" width="1280" height="720" loading="lazy"
+                     alt="ARDENOVA settings menu with brightness slider and fullscreen toggle">
+              </button>
+            </div>
+            <p class="media-note">In-engine captures from the current Godot build. Character art is placeholder.</p>
+          </div>
+
+          <div class="card__body">
+            <div class="card__meta">
+              <span class="tag tag--status">In development</span>
+              <span class="tag">Independent</span>
+              <span class="tag">2026–present</span>
+            </div>
+            <h3>ARDENOVA</h3>
+            <p class="card__sub">Original 2D pixel-art action game: worldbuilding, characters, combat design and a playable front-end</p>
+            <p>
+              ARDENOVA is my own game, set on a rebuilt future Earth where humans and aliens live together and
+              don't always agree. It opens with a tournament arc. I write the world and story, design the
+              characters and their abilities, and plan real-time top-down combat. The current Godot build
+              covers the front-end, and combat is the next milestone.
+            </p>
+
+            <div class="status-grid">
+              <div>
+                <h4><span class="pip pip--done"></span>Implemented (Godot 4)</h4>
+                <ul>
+                  <li>Main menu with animated transitions and shader effects</li>
+                  <li>Two-player character select (VS and Practice modes) with independent cursors</li>
+                  <li>Data-driven roster: each fighter is a Godot <code>Resource</code></li>
+                  <li>Settings: brightness, fullscreen, audio, and keyboard/gamepad rebinding saved to a config file</li>
+                </ul>
+              </div>
+              <div>
+                <h4><span class="pip pip--wip"></span>In design</h4>
+                <ul>
+                  <li>Real-time top-down combat system</li>
+                  <li>Character abilities and kits</li>
+                  <li>Story, world map and region design</li>
+                  <li>Original pixel-art sprites (Aseprite)</li>
+                </ul>
+              </div>
+            </div>
+
+            <dl class="facts">
+              <div><dt>My role</dt><dd>Solo developer: concept, story, character and combat design, UI direction, Godot implementation</dd></div>
+              <div><dt>Tools</dt><dd>Godot 4 (GDScript), Aseprite</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <!-- EARLY PROJECTS -->
+        <div class="early" id="early">
+          <p class="label">Early projects</p>
+          <article class="card card--compact">
+            <div class="card__meta">
+              <span class="tag">Scratch</span><span class="tag">2022 · Grade 9</span><span class="tag">Published publicly</span>
+            </div>
+            <h3>2D Fighting Game (Scratch)</h3>
+            <p>
+              A two-character fan-made fighting game I built and published in Grade 9. It has a Ki energy
+              meter, melee combos, teleporting, charged special attacks and transformations, each with its
+              own energy cost.
+              <span class="muted">Non-commercial fan project. The character sprites came from other creators; the programming and game logic are mine.</span>
+            </p>
+            <p class="card__links">
+              <a class="link" href="https://scratch.mit.edu/projects/670411975/" target="_blank" rel="noopener">Play on Scratch ↗</a>
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="label">03 / Toolkit</p>
+          <h2 id="skills-title">Technical skills</h2>
+          <p class="section__lede">Tools I have actually used, and what I used them for.</p>
+        </header>
+
+        <div class="skills">
+          <section class="skill">
+            <h3><span class="skill__icon" aria-hidden="true">#</span>Cybersecurity</h3>
+            <ul>
+              <li><strong>CTF competitions</strong><span>2 events, team top 5 once</span></li>
+              <li><strong>Reconnaissance</strong><span>Nmap scanning and enumeration</span></li>
+              <li><strong>Exploitation</strong><span>Metasploit Framework</span></li>
+              <li><strong>Traffic analysis</strong><span>Wireshark, tcpdump</span></li>
+              <li><strong>BSc Cybersecurity</strong><span>GUtech, in progress</span></li>
+            </ul>
+          </section>
+          <section class="skill">
+            <h3><span class="skill__icon" aria-hidden="true">$</span>Systems &amp; tools</h3>
+            <ul>
+              <li><strong>Kali Linux</strong><span>Main security environment</span></li>
+              <li><strong>Linux</strong><span>Command line, file system, permissions</span></li>
+              <li><strong>Networking</strong><span>OSI model, IP addressing, core protocols</span></li>
+              <li><strong>TryHackMe</strong><span>Linux &amp; Networking Fundamentals</span></li>
+              <li><strong>GitHub</strong><span>Hosting and presenting repositories</span></li>
+            </ul>
+          </section>
+          <section class="skill">
+            <h3><span class="skill__icon" aria-hidden="true">&lt;/&gt;</span>Programming languages</h3>
+            <ul>
+              <li><strong>C++</strong><span>OOP, gameplay programming, Raylib</span></li>
+              <li><strong>Python</strong><span>Scripting and problem solving</span></li>
+              <li><strong>Bash</strong><span>Linux command line and scripting</span></li>
+              <li><strong>Java</strong><span>Object-oriented programming</span></li>
+              <li><strong>GDScript</strong><span>Godot (ARDENOVA)</span></li>
+            </ul>
+          </section>
+          <section class="skill">
+            <h3><span class="skill__icon" aria-hidden="true">▶</span>Game development</h3>
+            <ul>
+              <li><strong>Raylib</strong><span>Game loop, input, collision, rendering</span></li>
+              <li><strong>Godot 4</strong><span>Scenes, UI, resources, input mapping</span></li>
+              <li><strong>Gameplay design</strong><span>Combat, abilities, progression</span></li>
+              <li><strong>Aseprite</strong><span>2D pixel-art workflow</span></li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section section--alt" id="about" aria-labelledby="about-title">
+      <div class="wrap about">
+        <header class="section__head">
+          <p class="label">04 / About</p>
+          <h2 id="about-title">About me</h2>
+        </header>
+        <div class="about__body">
+          <p class="about__lead">
+            I'm a cybersecurity undergraduate at the German University of Technology in Oman (GUtech), graduating in 2029.
+            Security is my main focus; programming and game development are how I build things.
+          </p>
+          <p>
+            Most of my security practice happens in Kali Linux: scanning and enumerating with Nmap,
+            working with exploits in Metasploit, and reading network traffic in Wireshark and tcpdump. Capture the Flag
+            competitions are where it comes together. I've competed in two at GUtech, and my team finished in the top five in one.
+          </p>
+          <p>
+            I've also been writing code since I made my first game in Scratch in Grade 9. At university I wrote C++
+            gameplay systems for a team-built Raylib game, and I'm building my own game, ARDENOVA, in Godot.
+            Both sides feed each other: building systems teaches me where they're fragile, and security teaches me
+            to write code that holds up.
+          </p>
+        </div>
+        <aside class="about__card" aria-label="Quick facts">
+          <dl>
+            <div><dt>Studying</dt><dd>BSc Cybersecurity, GUtech</dd></div>
+            <div><dt>Graduating</dt><dd>2029</dd></div>
+            <div><dt>Based in</dt><dd>Oman</dd></div>
+            <div><dt>Focus</dt><dd>Cybersecurity</dd></div>
+            <div><dt>Also builds</dt><dd>Software &amp; games (C++, Godot)</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact">
+        <p class="label">05 / Contact</p>
+        <h2 id="contact-title">Let's talk.</h2>
+        <p class="section__lede">I'm open to internships, junior roles and project collaborations in security, software and game development.</p>
+        <div class="contact__links">
+          <a class="contact__item" href="mailto:kh4l1lquseimi@gmail.com">
+            <span class="contact__k">Email</span>
+            <span class="contact__v">kh4l1lquseimi@gmail.com</span>
+          </a>
+          <button class="contact__copy btn btn--ghost" type="button" data-copy="kh4l1lquseimi@gmail.com">Copy email</button>
+          <a class="contact__item" href="https://github.com/kh4l1l-07" target="_blank" rel="noopener">
+            <span class="contact__k">GitHub</span>
+            <span class="contact__v">github.com/kh4l1l-07 ↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <span>© <span id="year">2026</span> Al Khalil Al-Quseimi</span>
+      <span class="muted">Static HTML, CSS &amp; JavaScript · GitHub Pages</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Image viewer">
+    <form method="dialog"><button class="lightbox__close" aria-label="Close">×</button></form>
+    <img alt="">
+    <p class="lightbox__cap"></p>
+  </dialog>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
